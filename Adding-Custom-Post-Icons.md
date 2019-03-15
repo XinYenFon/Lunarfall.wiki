@@ -29,7 +29,7 @@ Board: (Unchanged)
 
 Location: (Unchanged)
 
-### Brand Icons (Fab)
+### Brand Icons (Fab)(Requires Lunarfall v0.6.5 or above)
 Filename: youtube fab
 
 Tooltip or description: YouTube icon for posts!
